@@ -458,9 +458,9 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
 #EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="" group-title="🌊港澳频道",凤凰中文
 http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="凤凰香港台" tvg-logo="" group-title="🌊港澳频道",凤凰香港台
-http://r.jdshipin.com/yDoTN
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="凤凰香港台" tvg-logo="" group-title="🌊港澳频道",凤凰香港台
-http://m.061899.xyz/mg/fhhk
+http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 
 #EXTINF:-1 tvg-id="" tvg-name="环球电视台" tvg-logo="" group-title="🌊港澳频道",环球电视台
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
@@ -640,6 +640,8 @@ https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="清河经济综艺" tvg-logo="" group-title="🌏 河北频道",清河经济综艺
 https://jwcdnqx.hebyun.com.cn/live/qinghe2/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="迁西综合" tvg-logo="" group-title="🌏 河北频道",迁西综合
+https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="淄博交通文艺广播" tvg-logo="" group-title="🌏 河北频道",淄博交通文艺广播
 http://ls.qingting.fm/live/2810.m3u8
 #EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://gh.llkk.cc/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/山东新闻.png" group-title="🏠 山东省级" tvg-chno="502" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000314/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,山东新闻
