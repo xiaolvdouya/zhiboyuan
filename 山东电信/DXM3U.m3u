@@ -194,14 +194,6 @@ http://150.138.8.143/00/SNM/CHANNEL00000357/index.m3u8
 #EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿拉伯语" tvg-logo="https://gh.llkk.cc/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/CGTN阿语.png" group-title="🌍 央视付费" tvg-chno="409" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000356/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,CGTN阿拉伯语
 http://150.138.8.143/00/SNM/CHANNEL00000356/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
-http://116.148.117.164:7788/959986621
-#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
-http://47.119.24.76:59093/959986621
-#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
-http://112.109.206.234:9999/rtp/239.255.40.89:8208
-#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
-http://116.148.117.164:7788/959986621
-#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
 http://47.119.24.76:59093/959986621
 #EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
 http://198.204.228.26/live/zgqx.m3u8
@@ -448,23 +440,23 @@ http://iptv.4666888.xyz/iptv2A.php?id=40
 
 >>>>>>> bec1b5772e910c5ad1750279f236290575eefc1b
 #EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
+http://bobohome.ignorelist.com:20247/fengshows?id=1
+#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
+https://iptv.raind.fun/fengshows-info.flv?live=1
+#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
+http://183.239.248.218:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="" group-title="🌊港澳频道",凤凰中文
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
-http://r.jdshipin.com/0Rp07
-#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
-http://t.061899.xyz/tl/js/js.php?id=fhwszxt
-#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
-https://cdn.qd.je/163189.php?id=fhzx
-#EXTINF:-1 tvg-id="142" tvg-name="凤凰资讯" tvg-logo="" group-title="🌊港澳频道",凤凰资讯
-http://rihou.cc:555/tv/[Pd]凤凰资讯
 #EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="" group-title="🌊港澳频道",凤凰中文
-http://rihou.cc:555/tv/[Pd]凤凰中文
+http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
 #EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="" group-title="🌊港澳频道",凤凰中文
-http://r.jdshipin.com/cCCzW
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
 #EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="" group-title="🌊港澳频道",凤凰中文
-http://t.061899.xyz/tl/js/js.php?id=fhwszwt
-#EXTINF:-1 tvg-id="141" tvg-name="凤凰中文" tvg-logo="" group-title="🌊港澳频道",凤凰中文
-http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="凤凰香港台" tvg-logo="" group-title="🌊港澳频道",凤凰香港台
 http://r.jdshipin.com/yDoTN
 #EXTINF:-1 tvg-id="" tvg-name="凤凰香港台" tvg-logo="" group-title="🌊港澳频道",凤凰香港台
