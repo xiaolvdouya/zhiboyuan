@@ -198,8 +198,13 @@ http://116.148.117.164:7788/959986621
 #EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
 http://47.119.24.76:59093/959986621
 #EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
-http://223.167.209.88:1234/959986621
-
+http://112.109.206.234:9999/rtp/239.255.40.89:8208
+#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
+http://116.148.117.164:7788/959986621
+#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
+http://47.119.24.76:59093/959986621
+#EXTINF:-1 tvg-id="" tvg-name="中国天气" tvg-logo="" group-title="⭐ 卫视频道",中国天气
+http://198.204.228.26/live/zgqx.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gh.llkk.cc/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/河北卫视.png" group-title="⭐ 卫视频道" tvg-chno="122" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000330/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,河北卫视
 http://150.138.8.143/00/SNM/CHANNEL00000330/index.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://gh.llkk.cc/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/北京卫视.png" group-title="⭐ 卫视频道" tvg-chno="105" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000302/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,北京卫视
