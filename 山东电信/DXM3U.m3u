@@ -68,13 +68,13 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 http://iptv.4666888.xyz/iptv2A.php?id=61
 #EXTINF:-1 tvg-id="" tvg-name="中國電影" tvg-logo="" group-title="📺 央视频道",中國電影
 http://iptv.4666888.xyz/iptv2A.php?id=61
-#EXTINF:-1 tvg-id="" tvg-name="央视精品" tvg-logo="" group-title="🌍 央视付费",央视精品
+#EXTINF:-1 tvg-id="" tvg-name="央视文化精品" tvg-logo="" group-title="🌍 央视付费",央视文化精品
 http://107.150.60.122/live/ysjp.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="央视精品" tvg-logo="" group-title="🌍 央视付费",央视精品
+#EXTINF:-1 tvg-id="" tvg-name="央视文化精品" tvg-logo="" group-title="🌍 央视付费",央视文化精品
 http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="央视精品" tvg-logo="" group-title="🌍 央视付费",央视精品
+#EXTINF:-1 tvg-id="" tvg-name="央视文化精品" tvg-logo="" group-title="🌍 央视付费",央视文化精品
 http://173.208.212.130:8181/720p/ysjp.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="央视精品" tvg-logo="" group-title="🌍 央视付费",央视精品
+#EXTINF:-1 tvg-id="" tvg-name="央视文化精品" tvg-logo="" group-title="🌍 央视付费",央视文化精品
 http://183.11.239.36:808/hls/97/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="卫生健康" tvg-logo="" group-title="🌍 央视付费",卫生健康
 http://107.150.60.122/live/wsjk.m3u8
