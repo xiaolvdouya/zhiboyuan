@@ -316,6 +316,9 @@ http://150.138.8.143/00/SNM/CHANNEL00000071/index.m3u8
 http://150.138.8.143/00/SNM/CHANNEL00000668/index.m3u8
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/农林卫视.png" group-title="⭐ 卫视频道" tvg-chno="148" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000072/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="720x576" ,农林卫视
 http://150.138.8.143/00/SNM/CHANNEL00000072/index.m3u8
+
+
+
 #EXTINF:-1 tvg-id="重温经典影视" tvg-name="重温经典影视" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/重温经典影视.png" group-title="🎬 特色频道" tvg-chno="354" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000364/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,重温经典影视
 http://150.138.8.143/00/SNM/CHANNEL00000364/index.m3u8
 #EXTINF:-1 tvg-id="重温经典影视" tvg-name="重温经典影视" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/重温经典影视.png" group-title="🎬 特色频道" tvg-chno="355" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL20000003/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,重温经典影视
@@ -535,6 +538,10 @@ http://cdn6.163189.xyz/163189/amzy
 http://cdn.163189.xyz/163189/now
 #EXTINF:-1 tvg-id="" tvg-name="NOW新闻台" tvg-logo="" group-title="🌊港澳频道",NOW新闻台
 http://cdn.163189.xyz/163189/now
+
+
+
+
 #EXTINF:-1 tvg-id="" tvg-name="唐人卫视" tvg-logo="" group-title="🌏 台湾频道",唐人卫视
 https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="唐人卫视" tvg-logo="" group-title="🌏 台湾频道",唐人卫视
@@ -595,6 +602,9 @@ http://iptv.4666888.xyz/iptv2A.php?id=49
 http://iptv.4666888.xyz/iptv2A.php?id=50
 #EXTINF:-1 tvg-id="" tvg-name="NOW NEWS" tvg-logo="" group-title="🌏 台湾频道",NOW NEWS
 http://cdn.163189.xyz/163189/now
+
+
+
 #EXTINF:-1 tvg-id="" tvg-name="河北经济" tvg-logo="" group-title="🌏 河北频道",河北经济
 http://1.94.31.214/php/hebei.php?id=jjsh
 #EXTINF:-1 tvg-id="" tvg-name="河北都市" tvg-logo="" group-title="🌏 河北频道",河北都市
@@ -645,6 +655,9 @@ https://jwcdnqx.hebyun.com.cn/live/qinghe2/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="淄博交通文艺广播" tvg-logo="" group-title="🌏 河北频道",淄博交通文艺广播
 http://ls.qingting.fm/live/2810.m3u8
+
+
+
 #EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/山东新闻.png" group-title="🏠 山东省级" tvg-chno="502" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000314/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,山东新闻
 http://150.138.8.143/00/SNM/CHANNEL10000314/index.m3u8
 #EXTINF:-1 tvg-id="山东齐鲁" tvg-name="山东齐鲁" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/山东齐鲁.png" group-title="🏠 山东省级" tvg-chno="501" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL10000313/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,山东齐鲁
@@ -667,6 +680,10 @@ http://150.138.8.143/00/SNM/CHANNEL00000340/index.m3u8
 http://150.138.8.143/00/SNM/CHANNEL00000331/index.m3u8
 #EXTINF:-1 tvg-id="居家购物" tvg-name="居家购物" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/居家购物.png" group-title="🏠 山东省级" tvg-chno="511" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000700/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,居家购物
 http://150.138.8.143/00/SNM/CHANNEL00000700/index.m3u8
+
+
+
+
 #EXTINF:-1 tvg-id="东营综合" tvg-name="东营综合" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/东营综合.png" group-title="🏙️ 市级频道" tvg-chno="639" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000226/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="720x576" ,东营综合
 http://150.138.8.143/00/SNM/CHANNEL00000226/index.m3u8
 #EXTINF:-1 tvg-id="东营公共" tvg-name="东营公共" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/东营公共.png" group-title="🏙️ 市级频道" tvg-chno="640" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000227/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="720x576" ,东营公共
@@ -953,6 +970,46 @@ http://150.138.8.143/00/SNM/CHANNEL00001058/index.m3u8
 http://150.138.8.143/00/SNM/CHANNEL00001051/index.m3u8
 #EXTINF:-1 tvg-id="武城影视" tvg-name="武城影视" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/武城影视.png" group-title="🏘️ 县级频道" tvg-chno="779" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001060/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,武城影视
 http://150.138.8.143/00/SNM/CHANNEL00001060/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="💎 4K超高清" tvg-chno="61" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,CCTV-4K
+http://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="💎 4K超高清" tvg-chno="62" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224//3221227032/422297679.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,CCTV-16
+http://150.138.8.132/PLTV/88888888/224/3221227032/422297679.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" group-title="💎 4K超高清" tvg-chno="63" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,湖南卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil
+#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="💎 4K超高清" tvg-chno="64" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227453/527738500.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,浙江卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227453/527738500.smil
+#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="💎 4K超高清" tvg-chno="65" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227446/527738562.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,江苏卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227446/527738562.smil
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视4K.png" group-title="💎 4K超高清" tvg-chno="66" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227331/527738511.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,东方卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227331/527738511.smil
+#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="💎 4K超高清" tvg-chno="67" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227299/518924348.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,北京卫视
+http://150.138.8.132/PLTV/88888888/224/3221227299/518924348.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" group-title="💎 4K超高清" tvg-chno="68" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227437/521682524.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,广东卫视
+http://150.138.8.132/PLTV/88888888/224/3221227437/521682524.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视4K.png" group-title="💎 4K超高清" tvg-chno="69" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227307/521682571.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,深圳卫视
+http://150.138.8.132/PLTV/88888888/224/3221227307/521682571.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="💎 4K超高清" tvg-chno="70" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227442/527218192.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,山东卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227442/527218192.smil
+#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="💎 4K超高清" tvg-chno="71" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227335/527738522.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,四川卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227335/527738522.smil
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227473/552212389.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,天津卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227473/552212389.smil
+#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,贵州卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,重庆卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil
+#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,江西卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,辽宁卫视
+rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil
+
+
+
+
+
 #EXTINF:-1 tvg-id="山东综合广播" tvg-name="山东综合广播" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/山东综合广播.png" group-title="⏸️ 备用频道" tvg-chno="801" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00004008/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,山东综合广播
 http://150.138.8.143/00/SNM/CHANNEL00004008/index.m3u8
 #EXTINF:-1 tvg-id="山东经济广播" tvg-name="山东经济广播" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/山东经济广播.png" group-title="⏸️ 备用频道" tvg-chno="802" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00003001/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,山东经济广播
@@ -980,32 +1037,6 @@ http://150.138.8.143/00/SNM/CHANNEL00004004/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="北京纪实科教" tvg-logo="" group-title="☘️ 北京频道",北京纪实科教
-rtsp://150.138.8.132/PLTV/88888888/224/3221226225/10000100000000060000000003301187_0.smil
-#EXTINF:-1 tvg-id="" tvg-name="北京纪实科教" tvg-logo="" group-title="☘️ 北京频道",北京纪实科教
-http://150.138.8.143/00/SNM/CHANNEL00000332/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="" group-title="☘️ 北京频道",北京卡酷少儿
-rtsp://150.138.8.132/PLTV/88888888/224/3221227167/448429701.smil
-#EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="" group-title="☘️ 北京频道",北京卡酷少儿
-http://150.138.8.143/00/SNM/CHANNEL00000661/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="" group-title="☘️ 北京频道",北京卡酷少儿
-http://150.138.8.143/00/SNM/CHANNEL00000048/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="" group-title="☘️ 北京频道",北京卡酷少儿
-http://218.13.170.98:9901/tsfile/live/1021_1.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京新闻" tvg-logo="" group-title="☘️ 北京频道",北京新闻
-https://ls.qingting.fm/live/339/64k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京新闻" tvg-logo="" group-title="☘️ 北京频道",北京新闻
-https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京新闻" tvg-logo="" group-title="☘️ 北京频道",北京新闻
-https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京新闻" tvg-logo="" group-title="☘️ 北京频道",北京新闻
-http://live.xmcdn.com/live/91/64.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京新闻" tvg-logo="" group-title="☘️ 北京频道",北京新闻
-http://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京财经" tvg-logo="" group-title="☘️ 北京频道",北京财经
-https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1 tvg-id="" tvg-name="北京生活" tvg-logo="" group-title="☘️ 北京频道",北京生活
-https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
 
 
 
@@ -1082,20 +1113,6 @@ http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="" group-title="☘️海南频道",海南卫视
-http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-#EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="" group-title="☘️海南频道",三沙卫视
-http://nn.7x9d.cn/地方台8563/海南.php?id=ssws
-#EXTINF:-1 tvg-id="" tvg-name="海南自贸" tvg-logo="" group-title="☘️海南频道",海南自贸
-http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
-#EXTINF:-1 tvg-id="" tvg-name="海南新闻" tvg-logo="" group-title="☘️海南频道",海南新闻
-http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
-#EXTINF:-1 tvg-id="" tvg-name="海南公共" tvg-logo="" group-title="☘️海南频道",海南公共
-http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
-#EXTINF:-1 tvg-id="" tvg-name="海南文旅" tvg-logo="" group-title="☘️海南频道",海南文旅
-http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
-#EXTINF:-1 tvg-id="" tvg-name="海南少儿" tvg-logo="" group-title="☘️海南频道",海南少儿
-http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
 
 
 
@@ -1121,40 +1138,6 @@ http://txmov2.a.kwimgs.com/upic/2022/02/01/11/BMjAyMjAyMDExMTEwMjNfNDAzMDAxOTlfN
 https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8
 
 
-
-
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="💎 4K超高清" tvg-chno="61" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,CCTV-4K
-http://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="💎 4K超高清" tvg-chno="62" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224//3221227032/422297679.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,CCTV-16
-http://150.138.8.132/PLTV/88888888/224/3221227032/422297679.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" group-title="💎 4K超高清" tvg-chno="63" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,湖南卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil
-#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/浙江卫视4K.png" group-title="💎 4K超高清" tvg-chno="64" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227453/527738500.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,浙江卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227453/527738500.smil
-#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江苏卫视4K.png" group-title="💎 4K超高清" tvg-chno="65" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227446/527738562.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,江苏卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227446/527738562.smil
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/东方卫视4K.png" group-title="💎 4K超高清" tvg-chno="66" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227331/527738511.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,东方卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227331/527738511.smil
-#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/北京卫视4K.png" group-title="💎 4K超高清" tvg-chno="67" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227299/518924348.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,北京卫视
-http://150.138.8.132/PLTV/88888888/224/3221227299/518924348.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/广东卫视4K.png" group-title="💎 4K超高清" tvg-chno="68" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227437/521682524.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,广东卫视
-http://150.138.8.132/PLTV/88888888/224/3221227437/521682524.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/深圳卫视4K.png" group-title="💎 4K超高清" tvg-chno="69" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227307/521682571.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,深圳卫视
-http://150.138.8.132/PLTV/88888888/224/3221227307/521682571.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/山东卫视4K.png" group-title="💎 4K超高清" tvg-chno="70" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227442/527218192.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,山东卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227442/527218192.smil
-#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/四川卫视4K.png" group-title="💎 4K超高清" tvg-chno="71" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227335/527738522.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,四川卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227335/527738522.smil
-#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/天津卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227473/552212389.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,天津卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227473/552212389.smil
-#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/贵州卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,贵州卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/重庆卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,重庆卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil
-#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,江西卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil
-#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,辽宁卫视
-rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil
 
 
 
