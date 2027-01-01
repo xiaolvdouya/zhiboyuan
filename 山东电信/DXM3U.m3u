@@ -319,10 +319,7 @@ http://150.138.8.143/00/SNM/CHANNEL00000072/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="重温经典影视" tvg-name="重温经典影视" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/重温经典影视.png" group-title="🎬 特色频道" tvg-chno="354" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000364/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,重温经典影视
-http://150.138.8.143/00/SNM/CHANNEL00000364/index.m3u8
-#EXTINF:-1 tvg-id="重温经典影视" tvg-name="重温经典影视" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/重温经典影视.png" group-title="🎬 特色频道" tvg-chno="355" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL20000003/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,重温经典影视
-http://150.138.8.143/00/SNM/CHANNEL20000003/index.m3u8
+
 #EXTINF:-1 tvg-id="中国教育1" tvg-name="CETV1" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/CETV1.png" group-title="🎬 特色频道" tvg-chno="314" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000076/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,CETV1
 http://150.138.8.143/00/SNM/CHANNEL00000076/index.m3u8
 #EXTINF:-1 tvg-id="中国教育2" tvg-name="CETV2" tvg-logo="https://wget.la/https://raw.githubusercontent.com/sumingyd/IPTV-Scanner-Editor-Pro/main/img/CETV2.png" group-title="🎬 特色频道" tvg-chno="315" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000077/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="720x576" ,CETV2
@@ -439,6 +436,8 @@ https://o11.163189.xyz/stream/live/iqiyi/
 http://iptv.4666888.xyz/iptv2A.php?id=59
 #EXTINF:-1 tvg-id="" tvg-name="梦工场动漫" tvg-logo="" group-title="🎬 特色频道",梦工场动漫
 http://iptv.4666888.xyz/iptv2A.php?id=40
+#EXTINF:-1 tvg-id="NBL" tvg-name="NBL" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/NBL.png" group-title="🎬 特色频道" tvg-chno="344" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000702/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" resolution="1920x1080" ,NBL
+http://150.138.8.143/00/SNM/CHANNEL00000702/index.m3u8
 <<<<<<< HEAD
 =======
 
