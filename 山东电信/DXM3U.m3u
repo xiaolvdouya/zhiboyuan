@@ -1153,7 +1153,9 @@ rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil
 rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/江西卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,江西卫视
 rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil
-#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,辽宁卫视
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/辽宁卫视4K.png" group-title="💎 4K超高清" tvg-chno="72" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" resolution="3840x2160" ,辽宁卫视-4K
+rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil
+
 
 
 
